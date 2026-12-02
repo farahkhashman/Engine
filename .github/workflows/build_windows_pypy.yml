@@ -41,7 +41,7 @@ jobs:
         pip install setuptools
     - name: zlib
       run: |
-        $Url = "https://www.zlib.net/zlib132.zip"
+        $Url = "https://www.zlib.net/zlib14.zip"
         (New-Object System.Net.WebClient).DownloadFile($Url, "$env:TEMP\zlib.zip")
         Expand-Archive -Path "$env:TEMP\zlib.zip" -DestinationPath C:\local
         cd C:\local\zlib-1.4
