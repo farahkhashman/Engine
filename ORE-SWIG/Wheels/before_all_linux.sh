@@ -39,7 +39,7 @@ tar xfz boost_1_83_0.tar.gz
 cd boost_1_83_0
 export Eigen3_DIR=$CURRENT_DIR/eigen-3.4.0
 ./bootstrap.sh --with-libraries=date_time,filesystem,iostreams,log,program_options,regex,serialization,stacktrace,system,thread,timer
-./b2 install -sZLIB_SOURCE=$CURRENT_DIR/zlib-1.3.2
+./b2 install -sZLIB_SOURCE=$CURRENT_DIR/zlib-1.4
 cd ..
 echo "XYZ END unpack boost"
 
